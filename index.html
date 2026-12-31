@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080e19">
+  <meta name="description" content="DIGIVICE - Digital Partner System">
+  <title>DIGIVICE | Digital Partner System</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <main class="device">
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="signal"></span>
+        DIGIVICE
+      </div>
+      <div class="system-status">SYSTEM ONLINE</div>
+    </header>
+
+    <section class="screen">
+
+      <div class="screen-header">
+        <span>DIGITAL PARTNER SYSTEM</span>
+        <span id="clock">00:00</span>
+      </div>
+
+      <div class="partner-area">
+        <div class="partner-image" id="partnerImage">
+          <div class="scanline"></div>
+          <div class="partner-placeholder">?</div>
+          <div class="partner-label">NO PARTNER</div>
+        </div>
+
+        <div class="partner-info">
+          <span class="small-label">YOUR PARTNER</span>
+          <h1 id="partnerName">UNKNOWN</h1>
+          <span class="stage" id="partnerStage">NOT SELECTED</span>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span>HP</span>
+          <div class="bar"><div id="hpBar" class="fill hp"></div></div>
+          <b id="hpValue">100</b>
+        </div>
+
+        <div class="stat">
+          <span>EXP</span>
+          <div class="bar"><div id="expBar" class="fill exp"></div></div>
+          <b id="expValue">0</b>
+        </div>
+
+        <div class="stat">
+          <span>HUNGER</span>
+          <div class="bar"><div id="hungerBar" class="fill hunger"></div></div>
+          <b id="hungerValue">100</b>
+        </div>
+      </div>
+
+      <div class="level-info">
+        <span>LEVEL <b id="levelValue">01</b></span>
+        <span>ATTRIBUTE <b id="attributeValue">---</b></span>
+      </div>
+
+      <div class="message" id="message">
+        SYSTEM READY. SELECT YOUR PARTNER.
+      </div>
+
+    </section>
+
+    <nav class="menu">
+      <button onclick="showPage('partner')">
+        <span>◈</span> PARTNER
+      </button>
+      <button onclick="showPage('training')">
+        <span>⚡</span> TRAINING
+      </button>
+      <button onclick="showPage('battle')">
+        <span>⚔</span> BATTLE
+      </button>
+      <button onclick="showPage('collection')">
+        <span>▦</span> DATA
+      </button>
+    </nav>
+
+    <footer>
+      <span>DIGITAL WORLD NETWORK</span>
+      <span>VERSION 0.1</span>
+    </footer>
+
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
